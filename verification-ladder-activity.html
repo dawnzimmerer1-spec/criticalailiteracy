@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practice the five-step Verification Ladder: Isolate, Classify, Source, Test, Revise.">
+<meta name="theme-color" content="#16263a">
+<title>Verification Ladder Practice | Critical AI Literacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=site-logo">
+<style>
+.activity-hero{padding:3.5rem 0 2.25rem;background:linear-gradient(180deg,#f6f2e9 0%,#fff 100%)}
+.activity-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,.8fr);gap:2rem;align-items:start}
+.activity-card,.ladder-card{padding:1.25rem 1.4rem;border:1px solid rgba(22,38,58,.14);border-radius:1rem;background:#fff;margin-bottom:1.2rem}
+.ladder-card{position:sticky;top:1rem}
+.ladder-card ol{padding-left:1.3rem}.ladder-card li{margin:.65rem 0}
+.claim-box{padding:1rem 1.1rem;border-left:4px solid #a75a35;background:#f8f6f1;border-radius:0 .7rem .7rem 0}
+.source-notes{padding:1rem 1.15rem;background:#f6f3ed;border-radius:.7rem}
+.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{display:grid;gap:.4rem;margin:.9rem 0}
+.field label,fieldset legend{font-weight:700}
+select,textarea{width:100%;padding:.7rem .8rem;border:1px solid rgba(22,38,58,.25);border-radius:.6rem;background:#fff;color:inherit;font:inherit}
+textarea{min-height:5.5rem;resize:vertical}
+fieldset{border:1px solid rgba(22,38,58,.16);border-radius:.7rem;padding:.8rem 1rem;margin:.9rem 0}
+.feedback{min-height:1.5rem;padding:.6rem .75rem;border-radius:.5rem;background:#eef5f2}
+.feedback:empty{display:none}
+.print-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.25rem 0}
+@media(max-width:850px){.activity-grid{grid-template-columns:1fr}.ladder-card{position:static}.practice-grid{grid-template-columns:1fr}}
+@media print{.site-header,.site-footer,.print-actions,.activity-hero .button-row,.ladder-card,.interactive-controls{display:none!important}.activity-hero{padding:1rem 0}.activity-card{break-inside:avoid;box-shadow:none}.activity-grid{display:block}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="shell nav-wrap">
+<a class="brand" href="index.html" aria-label="Critical AI Literacy home"><img class="site-logo" src="critical-ai-literacy-logo.png" alt="Critical AI Literacy"></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+<a href="index.html#teaching">Teaching</a><a href="resources.html" aria-current="page">Resources</a><a href="index.html#verification">Verification</a>
+</nav></div></header>
+<main id="main">
+<section class="activity-hero"><div class="shell">
+<p class="breadcrumbs"><a href="index.html">Home</a> / <a href="resources.html">Resources</a> / Verification Ladder Practice</p>
+<p class="eyebrow">Interactive activity · about 15 minutes</p>
+<h1>Practice the <span>Verification Ladder</span></h1>
+<p class="lede">Work through five moves with two claims from a published study. Decide what the claim says, where to check it, what the source supports, and how to revise the wording.</p>
+<div class="print-actions">
+<a class="button primary" href="Verification_Ladder_Activity_Worksheet.pdf" download>Download printable activity worksheet (PDF)</a>
+<a class="button secondary" href="Verification_Ladder_Printable.pdf" download>Download the ladder (PDF)</a>
+<button class="button secondary" type="button" onclick="window.print()">Print this activity</button>
+<a class="button secondary" href="resources.html">Back to Resources</a>
+</div>
+</div></section>
+<section class="section"><div class="shell activity-grid">
+<div>
+<div class="activity-card">
+<p class="label">How to use this activity</p>
+<p>Read the claim and source notes. Use the five steps in order. Your written responses stay in this browser page and are not sent to a server. This is practice, not a graded test.</p>
+<div class="claim-box"><strong>Source record</strong><p>Weber-Wulff and colleagues studied tools designed to detect AI-generated text. The source notes below summarize details from the article record and abstract.</p><p><a href="https://doi.org/10.1007/s40979-023-00146-z" target="_blank" rel="noopener noreferrer">Open the article record</a></p></div>
+</div>
+<section class="activity-card" aria-labelledby="practice-one">
+<p class="eyebrow">Practice 1 · Guided</p><h2 id="practice-one">Check a numerical claim</h2>
+<div class="claim-box"><p><strong>AI-style statement:</strong> “The researchers tested 22 AI-text detection tools.”</p><p><strong>Claim to inspect:</strong> The researchers tested 22 tools.</p></div>
+<details class="source-notes"><summary>Show source notes</summary><ul><li>The study examined 12 publicly available tools and two commercial systems, for 14 tools total.</li><li>The source does not report a total of 22 tools.</li></ul><p>Notes paraphrase the article record and abstract. See the linked source record.</p></details>
+<div class="field"><label for="isolate-1">1. Isolate: Copy the exact claim you will check.</label><textarea id="isolate-1" name="isolate-1"></textarea></div>
+<div class="practice-grid">
+<div class="field"><label for="classify-1">2. Classify: What kind of claim is this?</label><select id="classify-1" name="classify-1"><option value="">Choose one</option><option value="fact">Fact</option><option value="statistic">Statistic</option><option value="interpretation">Interpretation</option><option value="opinion">Opinion</option></select></div>
+<div class="field"><label for="source-1">3. Source: Where should you check it?</label><select id="source-1" name="source-1"><option value="">Choose one</option><option value="article">The original article record or abstract</option><option value="ai">Another AI-generated answer</option><option value="confidence">The AI tool's confidence or fluency</option><option value="none">No source is needed</option></select></div>
+</div>
+<div class="field"><label for="test-1">4. Test: What do the source notes show?</label><select id="test-1" name="test-1"><option value="">Choose one</option><option value="supported">Supported</option><option value="partly">Partly supported</option><option value="contradicted">Contradicted by the source</option><option value="not-said">The source does not say</option><option value="not-found">No source found</option></select></div>
+<div class="field"><label for="revise-1">5. Revise: Correct the claim, add a citation, or explain why you would drop it.</label><textarea id="revise-1" name="revise-1"></textarea></div>
+<p class="feedback" id="feedback-1" aria-live="polite"></p>
+<details><summary>Reveal a worked check</summary><ol><li><strong>Isolate:</strong> “The researchers tested 22 tools.”</li><li><strong>Classify:</strong> Statistic.</li><li><strong>Source:</strong> Check the original article record or abstract.</li><li><strong>Test:</strong> The source describes 14 tools, so 22 is contradicted.</li><li><strong>Revise:</strong> “The study examined 14 AI-text detection tools (Weber-Wulff et al., 2023).”</li></ol></details>
+</section>
+<section class="activity-card" aria-labelledby="practice-two">
+<p class="eyebrow">Practice 2 · Try it yourself</p><h2 id="practice-two">Check a conclusion</h2>
+<div class="claim-box"><p><strong>AI-style statement:</strong> “The authors concluded that AI-text detectors are reliable enough to serve as primary evidence in misconduct cases.”</p><p><strong>Claim to inspect:</strong> The authors concluded the tools were reliable.</p></div>
+<details class="source-notes"><summary>Show source notes</summary><ul><li>The authors concluded that the available detection tools were neither accurate nor reliable.</li><li>The tools tended to classify AI-generated text as human-written, and performance worsened with content obfuscation.</li></ul><p>Notes paraphrase the article record and abstract. See the linked source record.</p></details>
+<div class="field"><label for="isolate-2">1. Isolate: Copy the exact claim you will check.</label><textarea id="isolate-2" name="isolate-2"></textarea></div>
+<div class="practice-grid">
+<div class="field"><label for="classify-2">2. Classify: What kind of claim is this?</label><select id="classify-2" name="classify-2"><option value="">Choose one</option><option value="fact">Fact</option><option value="statistic">Statistic</option><option value="interpretation">Interpretation</option><option value="opinion">Opinion</option></select></div>
+<div class="field"><label for="source-2">3. Source: Where should you check it?</label><select id="source-2" name="source-2"><option value="">Choose one</option><option value="article">The original article record or abstract</option><option value="ai">Another AI-generated answer</option><option value="confidence">The AI tool's confidence or fluency</option><option value="none">No source is needed</option></select></div>
+</div>
+<div class="field"><label for="test-2">4. Test: What do the source notes show?</label><select id="test-2" name="test-2"><option value="">Choose one</option><option value="supported">Supported</option><option value="partly">Partly supported</option><option value="contradicted">Contradicted by the source</option><option value="not-said">The source does not say</option><option value="not-found">No source found</option></select></div>
+<div class="field"><label for="revise-2">5. Revise: Correct the claim, add a citation, or explain why you would drop it.</label><textarea id="revise-2" name="revise-2"></textarea></div>
+<p class="feedback" id="feedback-2" aria-live="polite"></p>
+<details><summary>Reveal a worked check</summary><ol><li><strong>Isolate:</strong> “The authors concluded the tools were reliable.”</li><li><strong>Classify:</strong> Interpretation of the authors' conclusion.</li><li><strong>Source:</strong> Check the original article record or abstract.</li><li><strong>Test:</strong> The source says the tools were neither accurate nor reliable. The claim reverses the conclusion.</li><li><strong>Revise:</strong> “The authors concluded that the available tools were neither accurate nor reliable (Weber-Wulff et al., 2023).”</li></ol></details>
+</section>
+<section class="activity-card" aria-labelledby="reflection-title">
+<h2 id="reflection-title">Reflect and transfer</h2>
+<div class="field"><label for="reflection-1">Which step most changed your first impression of a claim?</label><textarea id="reflection-1" name="reflection-1"></textarea></div>
+<div class="field"><label for="reflection-2">Name a claim in your own research, teaching, or daily life that you could check with this ladder.</label><textarea id="reflection-2" name="reflection-2"></textarea></div>
+<p class="interactive-controls"><button class="button secondary" type="button" id="reset-activity">Clear my responses</button></p>
+<p class="fine-print">The goal is not to label every AI claim false. The goal is to make the claim answer to its evidence.</p>
+</section>
+</div>
+<aside>
+<div class="ladder-card" aria-labelledby="ladder-title"><p class="label">The Verification Ladder</p><h2 id="ladder-title">Five moves</h2><ol><li><strong>Isolate:</strong> Pull out one claim.</li><li><strong>Classify:</strong> Fact, statistic, interpretation, or opinion?</li><li><strong>Source:</strong> Where does this information live?</li><li><strong>Test:</strong> Does the source say it?</li><li><strong>Revise:</strong> Fix it, cite it, or drop it.</li></ol><a href="Verification_Ladder_Printable.pdf" download>Download the ladder (PDF)</a></div>
+</aside>
+</div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-grid"><div><strong>Critical AI Literacy</strong><p>Research, teaching, and practice for higher education.</p></div><div><a href="resources.html">Resources</a></div></div></footer>
+<script>
+(()=>{const answers=[{id:"1",classify:"statistic",source:"article",test:"contradicted",label:"Practice 1"},{id:"2",classify:"interpretation",source:"article",test:"contradicted",label:"Practice 2"}];
+const messages={statistic:"The source lists 14 tools, not 22. A precise correction is: The study examined 14 tools (Weber-Wulff et al., 2023).",interpretation:"The source says the tools were neither accurate nor reliable, which contradicts the statement.",source:"Use the original article record or abstract. A second AI answer or fluent wording is not independent evidence."};
+answers.forEach(a=>{const form=document;["classify","source","test"].forEach(step=>{const el=form.getElementById(step+"-"+a.id);el.addEventListener("change",()=>{const feedback=form.getElementById("feedback-"+a.id);const value=el.value;if(!value){feedback.textContent="";return;}feedback.textContent=value===a[step]?"That choice fits the source notes. Continue through the ladder.":step==="source"?messages.source:"Recheck the source notes, then compare your choice with the evidence.";});});});
+document.getElementById("reset-activity").addEventListener("click",()=>{document.querySelectorAll("textarea").forEach(el=>el.value="");document.querySelectorAll("select").forEach(el=>el.value="");document.querySelectorAll(".feedback").forEach(el=>el.textContent="");});
+})();
+</script>
+<script src="script.js"></script>
+</body></html>

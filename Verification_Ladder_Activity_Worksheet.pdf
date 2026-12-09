@@ -1,0 +1,115 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2032 >>
+stream
+BT /F1 22 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 746 Tm (Verification Ladder Activity Worksheet) Tj ET
+BT /F1 11 Tf 0.30 0.36 0.41 rg 1 0 0 1 54 720 Tm (Use the source notes to complete each move. Cite only what the source supports.) Tj ET
+BT /F1 13 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 684 Tm (Practice 1) Tj ET
+0.97 0.96 0.93 rg 0.80 0.84 0.86 RG 1 w 50 586 512 76 re B
+BT /F1 10 Tf 0.13 0.36 0.35 rg 1 0 0 1 64 638 Tm (CLAIM TO CHECK) Tj ET
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 64 620 Tm (The researchers tested 22 AI-text detection tools.) Tj ET
+BT /F1 11 Tf 0.13 0.36 0.35 rg 1 0 0 1 54 558 Tm (Source notes) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 540 Tm (The study examined 12 publicly available tools and two commercial systems, for 14 tools) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 527 Tm (total.) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 510 Tm (The source does not report a total of 22 tools.) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 493 Tm (Source: Weber-Wulff et al. \(2023\), Testing of Detection Tools for AI-Generated Text.) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 476 Tm (Article record: https://doi.org/10.1007/s40979-023-00146-z) Tj ET
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 420 Tm (1. ISOLATE: Copy the exact claim you are checking.) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 398 m 558 398 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 366 Tm (2. CLASSIFY: Fact, statistic, interpretation, or opinion?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 344 m 558 344 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 312 Tm (3. SOURCE: Where should you check this claim?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 290 m 558 290 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 258 Tm (4. TEST: What does the source support, contradict, or leave unstated?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 236 m 558 236 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 204 Tm (5. REVISE: Correct the claim, cite it, or explain why you would drop it.) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 182 m 558 182 l S
+0.76 0.80 0.82 RG 0.7 w 54 160 m 558 160 l S
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2197 >>
+stream
+BT /F1 22 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 746 Tm (Verification Ladder Activity Worksheet) Tj ET
+BT /F1 11 Tf 0.30 0.36 0.41 rg 1 0 0 1 54 720 Tm (Continue with the same source. Then reflect on a claim of your own.) Tj ET
+BT /F1 13 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 684 Tm (Practice 2) Tj ET
+0.97 0.96 0.93 rg 0.80 0.84 0.86 RG 1 w 50 586 512 76 re B
+BT /F1 10 Tf 0.13 0.36 0.35 rg 1 0 0 1 64 638 Tm (CLAIM TO CHECK) Tj ET
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 64 620 Tm (The authors concluded AI-text detectors are reliable enough to serve as) Tj ET
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 64 605 Tm (primary evidence in misconduct cases.) Tj ET
+BT /F1 11 Tf 0.13 0.36 0.35 rg 1 0 0 1 54 558 Tm (Source notes) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 540 Tm (The authors concluded the available detection tools were neither accurate nor reliable.) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 523 Tm (The tools tended to classify AI-generated text as human-written, and performance worsened) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 510 Tm (with content obfuscation.) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 493 Tm (Source: Weber-Wulff et al. \(2023\), Testing of Detection Tools for AI-Generated Text.) Tj ET
+BT /F1 9 Tf 0.22 0.28 0.34 rg 1 0 0 1 60 476 Tm (Article record: https://doi.org/10.1007/s40979-023-00146-z) Tj ET
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 420 Tm (1. ISOLATE: Copy the exact claim you are checking.) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 398 m 558 398 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 366 Tm (2. CLASSIFY: Fact, statistic, interpretation, or opinion?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 344 m 558 344 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 312 Tm (3. SOURCE: Where should you check this claim?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 290 m 558 290 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 258 Tm (4. TEST: What does the source support, contradict, or leave unstated?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 236 m 558 236 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 204 Tm (5. REVISE: Correct the claim, cite it, or explain why you would drop it.) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 182 m 558 182 l S
+0.76 0.80 0.82 RG 0.7 w 54 160 m 558 160 l S
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1130 >>
+stream
+BT /F1 22 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 746 Tm (Transfer the Verification Ladder) Tj ET
+BT /F1 11 Tf 0.30 0.36 0.41 rg 1 0 0 1 54 719 Tm (Use the five moves on a claim from your own work, class, or daily life.) Tj ET
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 678 Tm (Claim to check:) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 656 m 558 656 l S
+0.76 0.80 0.82 RG 0.7 w 54 634 m 558 634 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 602 Tm (Where will you look for the source?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 580 m 558 580 l S
+0.76 0.80 0.82 RG 0.7 w 54 558 m 558 558 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 526 Tm (What would count as evidence for or against it?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 504 m 558 504 l S
+0.76 0.80 0.82 RG 0.7 w 54 482 m 558 482 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 450 Tm (What will you revise, cite, or drop?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 428 m 558 428 l S
+0.76 0.80 0.82 RG 0.7 w 54 406 m 558 406 l S
+BT /F1 11 Tf 0.09 0.15 0.23 rg 1 0 0 1 54 374 Tm (Which ladder step do you tend to skip?) Tj ET
+0.76 0.80 0.82 RG 0.7 w 54 352 m 558 352 l S
+0.76 0.80 0.82 RG 0.7 w 54 330 m 558 330 l S
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000253 00000 n 
+0000002336 00000 n 
+0000002462 00000 n 
+0000004710 00000 n 
+0000004836 00000 n 
+0000006017 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info << /Title (Verification Ladder Activity Worksheet) >> >>
+startxref
+6087
+%%EOF

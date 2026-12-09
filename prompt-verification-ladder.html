@@ -36,10 +36,6 @@
 @media(max-width:900px){.tool-layout{grid-template-columns:1fr}.tool-sidebar{position:static}}
 @media(max-width:650px){.answer-grid,.check-grid{grid-template-columns:1fr}.rung{grid-template-columns:1fr}.rung-num{width:44px;height:44px}}
 @media print{header,footer,.tool-sidebar,.breadcrumbs{display:none!important}.page-hero{padding:1rem 0}.decision-node,.rung{break-inside:avoid}}
-
-.print-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0 1.5rem}
-.print-actions .button{min-height:2.75rem}
-@media print{.print-actions{display:none!important}}
 </style>
 
 <style>
@@ -66,7 +62,6 @@
 <section class="section"><div class="shell tool-layout">
 <article>
 <p class="print-note">Use the ladder with any generative AI tool. The point is the workflow, not the brand.</p>
-<div class="print-actions"><a class="button primary" href="Verification_Ladder_Printable.pdf" download>Download printable PDF</a><button class="button secondary" type="button" onclick="window.print()">Print this ladder</button></div>
 <div class="ladder">
 <section class="rung"><div class="rung-num">1</div><div><p class="label">Clarify</p><h2>Define the question before prompting</h2><p>Write down what you actually need to know, what kind of evidence would count, and what constraints matter.</p><div class="prompt-box">Example: “Identify three major explanations for declining voter turnout among young adults in the U.S. since 2016. Distinguish claims from speculation.”</div></div></section>
 
