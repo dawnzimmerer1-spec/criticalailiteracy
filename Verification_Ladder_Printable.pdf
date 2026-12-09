@@ -1,0 +1,116 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3701 >>
+stream
+0.090 0.150 0.230 rg
+BT /F2 20 Tf 1 0 0 1 36 750 Tm (Prompt-to-Verification Ladder) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 10 Tf 1 0 0 1 36 730 Tm (A six-rung process for moving from AI output to evidence-based judgment.) Tj ET
+0.247 0.459 0.435 rg 36 716 540 2 re f
+0.973 0.980 0.976 rg 36 624 540 78 re f
+0.820 0.860 0.870 RG 0.7 w 36 624 540 78 re S
+0.090 0.150 0.230 rg 48 641 40 40 re f
+1.000 1.000 1.000 rg
+BT /F2 19 Tf 1 0 0 1 61 655 Tm (1) Tj ET
+0.247 0.459 0.435 rg
+BT /F2 8.5 Tf 1 0 0 1 102 683 Tm (CLARIFY) Tj ET
+0.090 0.150 0.230 rg
+BT /F2 12.5 Tf 1 0 0 1 102 665 Tm (Define the question before prompting) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 9.2 Tf 1 0 0 1 102 647 Tm (Write what you need, what evidence would count, and what constraints matter.) Tj ET
+0.973 0.980 0.976 rg 36 535 540 78 re f
+0.820 0.860 0.870 RG 0.7 w 36 535 540 78 re S
+0.090 0.150 0.230 rg 48 552 40 40 re f
+1.000 1.000 1.000 rg
+BT /F2 19 Tf 1 0 0 1 61 566 Tm (2) Tj ET
+0.247 0.459 0.435 rg
+BT /F2 8.5 Tf 1 0 0 1 102 594 Tm (GENERATE) Tj ET
+0.090 0.150 0.230 rg
+BT /F2 12.5 Tf 1 0 0 1 102 576 Tm (Ask for a starting point, not the final answer) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 9.2 Tf 1 0 0 1 102 558 Tm (Use AI to surface ideas and terms. Treat its response as a starting hypothesis.) Tj ET
+0.973 0.980 0.976 rg 36 446 540 78 re f
+0.820 0.860 0.870 RG 0.7 w 36 446 540 78 re S
+0.090 0.150 0.230 rg 48 463 40 40 re f
+1.000 1.000 1.000 rg
+BT /F2 19 Tf 1 0 0 1 61 477 Tm (3) Tj ET
+0.247 0.459 0.435 rg
+BT /F2 8.5 Tf 1 0 0 1 102 505 Tm (EXTRACT) Tj ET
+0.090 0.150 0.230 rg
+BT /F2 12.5 Tf 1 0 0 1 102 487 Tm (Separate the response into checkable claims) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 9.2 Tf 1 0 0 1 102 469 Tm (List factual, causal, statistical, historical, or interpretive claims that need support.) Tj ET
+0.973 0.980 0.976 rg 36 357 540 78 re f
+0.820 0.860 0.870 RG 0.7 w 36 357 540 78 re S
+0.090 0.150 0.230 rg 48 374 40 40 re f
+1.000 1.000 1.000 rg
+BT /F2 19 Tf 1 0 0 1 61 388 Tm (4) Tj ET
+0.247 0.459 0.435 rg
+BT /F2 8.5 Tf 1 0 0 1 102 416 Tm (VERIFY) Tj ET
+0.090 0.150 0.230 rg
+BT /F2 12.5 Tf 1 0 0 1 102 398 Tm (Leave the response and search independently) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 9.2 Tf 1 0 0 1 102 380 Tm (Check source existence, claim support, authority, and currency with independent evidence.) Tj ET
+0.973 0.980 0.976 rg 36 268 540 78 re f
+0.820 0.860 0.870 RG 0.7 w 36 268 540 78 re S
+0.090 0.150 0.230 rg 48 285 40 40 re f
+1.000 1.000 1.000 rg
+BT /F2 19 Tf 1 0 0 1 61 299 Tm (5) Tj ET
+0.247 0.459 0.435 rg
+BT /F2 8.5 Tf 1 0 0 1 102 327 Tm (INTERROGATE) Tj ET
+0.090 0.150 0.230 rg
+BT /F2 12.5 Tf 1 0 0 1 102 309 Tm (Look for what the response leaves out) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 9.2 Tf 1 0 0 1 102 291 Tm (Check for uncertainty, disagreement, missing perspectives, bias, power, context, and consequences.) Tj ET
+0.973 0.980 0.976 rg 36 179 540 78 re f
+0.820 0.860 0.870 RG 0.7 w 36 179 540 78 re S
+0.090 0.150 0.230 rg 48 196 40 40 re f
+1.000 1.000 1.000 rg
+BT /F2 19 Tf 1 0 0 1 61 210 Tm (6) Tj ET
+0.247 0.459 0.435 rg
+BT /F2 8.5 Tf 1 0 0 1 102 238 Tm (DECIDE) Tj ET
+0.090 0.150 0.230 rg
+BT /F2 12.5 Tf 1 0 0 1 102 220 Tm (Keep, revise, or reject) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 9.2 Tf 1 0 0 1 102 202 Tm (Use evidence to decide what survives. Revise or reject what fails.) Tj ET
+0.240 0.300 0.340 rg
+BT /F1 9.2 Tf 1 0 0 1 102 191 Tm (Disclose AI use when required or useful.) Tj ET
+0.090 0.150 0.230 rg
+BT /F2 9.2 Tf 1 0 0 1 36 126 Tm (AI output is a starting point. Let sources, context, and human judgment support the conclusion.) Tj ET
+0.380 0.430 0.460 rg
+BT /F1 8 Tf 1 0 0 1 36 62 Tm (Critical AI Literacy | criticalailiteracy.net | McLendon Library, Hinds Community College) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Title (Prompt-to-Verification Ladder) /Author (Critical AI Literacy) /Subject (One-page printable teaching handout) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004003 00000 n 
+0000004073 00000 n 
+0000004148 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+4286
+%%EOF
