@@ -1,0 +1,124 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3233 >>
+stream
+0.086 0.149 0.227 rg 48 766 516 5 re f
+BT /F2 18 Tf 48 738 Td (AI Feedback Prompts for Quizzes and Rubrics) Tj ET
+BT /F1 9.8 Tf 48 714 Td (Printable faculty activity | About 25 minutes | Draft feedback prompts that support) Tj ET
+BT /F1 9.8 Tf 48 701.5 Td (learning and keep educator judgment visible.) Tj ET
+0.247 0.459 0.435 rg 48 677 4 16 re f
+BT /F2 11 Tf 60 681 Td (Purpose and guardrails) Tj ET
+BT /F1 9.3 Tf 60 663 Td (Use AI to help draft formative feedback, not to make grading or mastery decisions.) Tj ET
+BT /F1 9.3 Tf 60 651.5 Td (Anchor comments in a learning target, quiz item, rubric criterion, or observable) Tj ET
+BT /F1 9.3 Tf 60 640 Td (evidence. Review every draft before sharing.) Tj ET
+0.247 0.459 0.435 rg 48 618.5 4 16 re f
+BT /F2 11 Tf 60 622.5 Td (Privacy reminder) Tj ET
+BT /F1 9.3 Tf 60 604.5 Td (Use de-identified patterns or excerpts only when institutional rules permit. Do not) Tj ET
+BT /F1 9.3 Tf 60 593 Td (include names, student IDs, grades, or protected information in unapproved tools.) Tj ET
+0.247 0.459 0.435 rg 48 571.5 4 16 re f
+BT /F2 11 Tf 60 575.5 Td (1 | Repair a weak prompt) Tj ET
+BT /F1 9.3 Tf 60 557.5 Td (Weak prompt: "Tell the student what they did wrong.") Tj ET
+BT /F1 9.3 Tf 60 546 Td (What would you add?) Tj ET
+BT /F1 9.3 Tf 60 534.5 Td ([ ] A learning target or criterion) Tj ET
+BT /F1 9.3 Tf 60 523 Td ([ ] Evidence from the response or work) Tj ET
+BT /F1 9.3 Tf 60 511.5 Td ([ ] A guiding question or specific next step) Tj ET
+BT /F1 9.3 Tf 60 500 Td ([ ] Limits on grading, assumptions, and invented evidence) Tj ET
+BT /F1 9.3 Tf 60 488.5 Td ([ ] A privacy boundary) Tj ET
+BT /F1 9.3 Tf 60 477 Td (Which change would matter most for your task? ____________________________) Tj ET
+0.247 0.459 0.435 rg 48 455.5 4 16 re f
+BT /F2 11 Tf 60 459.5 Td (2 | Plan quiz feedback) Tj ET
+BT /F1 9.3 Tf 60 441.5 Td (Course or topic: ______________________________________________________) Tj ET
+BT /F1 9.3 Tf 60 430 Td (Learning target: ______________________________________________________) Tj ET
+BT /F1 9.3 Tf 60 418.5 Td (Quiz question or skill: _________________________________________________) Tj ET
+BT /F1 9.3 Tf 60 407 Td (De-identified response pattern or likely misconception: __________________) Tj ET
+BT /F1 9.3 Tf 60 395.5 Td (______________________________________________________________________) Tj ET
+0.247 0.459 0.435 rg 48 374 4 16 re f
+BT /F2 11 Tf 60 378 Td (Draft a quiz prompt) Tj ET
+BT /F1 9.3 Tf 60 360 Td (Ask AI to identify one accurate part if present, name the concept to revisit, and) Tj ET
+BT /F1 9.3 Tf 60 348.5 Td (offer one guiding question or next step without stating the answer. Tell it to use) Tj ET
+BT /F1 9.3 Tf 60 337 Td (only supplied information, say when information is insufficient, and not to grade,) Tj ET
+BT /F1 9.3 Tf 60 325.5 Td (infer student traits, or invent facts.) Tj ET
+BT /F1 9.3 Tf 60 314 Td (What would you change for your course? __________________________________) Tj ET
+BT /F1 9.3 Tf 60 302.5 Td (______________________________________________________________________) Tj ET
+0.4 0.45 0.5 rg 48 34 516 0.7 re f
+BT /F1 8 Tf 48 20 Td (Critical AI Literacy | Feedback prompts activity) Tj ET
+BT /F1 8 Tf 531 20 Td (1 / 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3045 >>
+stream
+0.086 0.149 0.227 rg 48 766 516 5 re f
+BT /F2 18 Tf 48 738 Td (Ground feedback in evidence) Tj ET
+BT /F1 9.8 Tf 48 714 Td (Continue with a rubric prompt, then review both drafts before using them with) Tj ET
+BT /F1 9.8 Tf 48 701.5 Td (learners.) Tj ET
+0.247 0.459 0.435 rg 48 677 4 16 re f
+BT /F2 11 Tf 60 681 Td (3 | Plan rubric feedback) Tj ET
+BT /F1 9.3 Tf 60 663 Td (Course or assignment: __________________________________________________) Tj ET
+BT /F1 9.3 Tf 60 651.5 Td (Rubric criterion: _____________________________________________________) Tj ET
+BT /F1 9.3 Tf 60 640 Td (Descriptor or expectation: _____________________________________________) Tj ET
+BT /F1 9.3 Tf 60 628.5 Td (De-identified, observable evidence from the work: ________________________) Tj ET
+BT /F1 9.3 Tf 60 617 Td (______________________________________________________________________) Tj ET
+0.247 0.459 0.435 rg 48 595.5 4 16 re f
+BT /F2 11 Tf 60 599.5 Td (Draft a rubric prompt) Tj ET
+BT /F1 9.3 Tf 60 581.5 Td (Ask AI to use only the named criterion and supplied evidence. Request one specific) Tj ET
+BT /F1 9.3 Tf 60 570 Td (strength when supported, one gap relative to the criterion, and one actionable next) Tj ET
+BT /F1 9.3 Tf 60 558.5 Td (step. If evidence is insufficient, require it to say so. Tell it not to assign a) Tj ET
+BT /F1 9.3 Tf 60 547 Td (score, compare students, infer traits, or invent evidence.) Tj ET
+0.247 0.459 0.435 rg 48 525.5 4 16 re f
+BT /F2 11 Tf 60 529.5 Td (4 | Review before using) Tj ET
+BT /F1 9.3 Tf 60 511.5 Td ([ ] The prompt names the target, question, or criterion.) Tj ET
+BT /F1 9.3 Tf 60 500 Td ([ ] Feedback is grounded in the response or evidence.) Tj ET
+BT /F1 9.3 Tf 60 488.5 Td ([ ] It gives a useful next step without giving away the answer.) Tj ET
+BT /F1 9.3 Tf 60 477 Td ([ ] It cannot assign grades or make mastery decisions.) Tj ET
+BT /F1 9.3 Tf 60 465.5 Td ([ ] It protects privacy and requests accessible, respectful language.) Tj ET
+BT /F1 9.3 Tf 60 454 Td ([ ] An educator will review and revise feedback before students receive it.) Tj ET
+0.247 0.459 0.435 rg 48 432.5 4 16 re f
+BT /F2 11 Tf 60 436.5 Td (Human review notes) Tj ET
+BT /F1 9.3 Tf 60 418.5 Td (What should the AI draft help the learner do next? _________________________) Tj ET
+BT /F1 9.3 Tf 60 407 Td (What should remain the instructor's decision? ____________________________) Tj ET
+BT /F1 9.3 Tf 60 395.5 Td (What would you verify or revise before sharing the feedback? ______________) Tj ET
+BT /F1 9.3 Tf 60 384 Td (______________________________________________________________________) Tj ET
+0.247 0.459 0.435 rg 48 362.5 4 16 re f
+BT /F2 11 Tf 60 366.5 Td (Remember) Tj ET
+BT /F1 9.3 Tf 60 348.5 Td (A checklist can reveal gaps in a prompt. It cannot establish that feedback is) Tj ET
+BT /F1 9.3 Tf 60 337 Td (accurate, fair, accessible, or appropriate for a particular learner.) Tj ET
+0.4 0.45 0.5 rg 48 34 516 0.7 re f
+BT /F1 8 Tf 48 20 Td (Critical AI Literacy | Feedback prompts activity) Tj ET
+BT /F1 8 Tf 531 20 Td (2 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000003542 00000 n 
+0000003678 00000 n 
+0000006775 00000 n 
+0000006845 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6920
+%%EOF

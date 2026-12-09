@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A faculty activity for designing AI feedback prompts for quizzes and rubrics while keeping grading and instructional judgment with the instructor.">
+<title>AI Feedback Prompts for Quizzes and Rubrics | Critical AI Literacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<style>
+.activity-hero{padding:3.5rem 0 2rem;background:linear-gradient(180deg,#f6f2e9 0%,#fff 100%)}.activity-wrap{max-width:920px}.breadcrumbs{font-size:.9rem;margin-bottom:1rem}
+.activity-intro,.activity-panel{padding:1.25rem 1.4rem;border:1px solid rgba(22,38,58,.14);border-radius:1rem;background:#fff;margin:1.1rem 0}.activity-panel h2{font-size:1.3rem;margin:.1rem 0 .65rem}.activity-panel h3{font-size:1.05rem;margin:1rem 0 .45rem}
+.note-box{padding:1rem 1.1rem;border-left:4px solid #3f756f;border-radius:.5rem;background:#f2f7f5}.weak-prompt{padding:1rem 1.1rem;border-left:4px solid #9b6b53;border-radius:.5rem;background:#faf4f1;font-weight:700}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}.field-grid label{display:grid;gap:.4rem;font-weight:700}.field-grid input,.field-grid textarea{width:100%;padding:.7rem;border:1px solid rgba(22,38,58,.24);border-radius:.55rem;font:inherit}.field-grid textarea{min-height:5.5rem}
+.question-set{margin:1rem 0;padding:1rem;border:1px solid rgba(22,38,58,.12);border-radius:.8rem;background:#fbfcfc}.question-set legend{font-weight:700;padding:0 .25rem}.question-set label{display:flex;gap:.65rem;align-items:flex-start;margin:.7rem 0;line-height:1.5}.question-set input{margin-top:.25rem;accent-color:#24756d}
+.activity-controls{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}.feedback{display:none;margin:.75rem 0 0;padding:.8rem 1rem;border-radius:.65rem;background:#edf5f3}.feedback.visible{display:block}.output-box{width:100%;min-height:12rem;padding:.8rem;border:1px solid rgba(22,38,58,.2);border-radius:.6rem;font:inherit;line-height:1.5}
+.privacy-note{font-size:.92rem;color:#52606b}.checklist{display:grid;gap:.55rem}.checklist label{display:flex;gap:.65rem;align-items:flex-start;line-height:1.5}
+@media(max-width:650px){.field-grid{grid-template-columns:1fr}}@media print{.site-header,.site-footer,.breadcrumbs,.activity-controls,.print-note{display:none!important}.activity-hero{padding:0}.activity-panel,.activity-intro{break-inside:avoid;box-shadow:none;border-color:#aaa}.activity-wrap{max-width:none}.question-set{break-inside:avoid}body{color:#111;background:#fff}}
+</style></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="shell nav-wrap"><a class="brand" href="index.html" aria-label="Critical AI Literacy home"><img class="site-logo" src="critical-ai-literacy-logo.png" alt="Critical AI Literacy"></a><nav class="site-nav" aria-label="Primary navigation"><a href="index.html#teaching">Teaching</a><a href="resources.html#ai-feedback-prompts-quizzes-rubrics" aria-current="page">Resources</a></nav></div></header>
+<main id="main">
+<section class="activity-hero"><div class="shell activity-wrap"><p class="breadcrumbs"><a href="index.html">Home</a> / <a href="resources.html">Resources</a> / AI Feedback Prompts for Quizzes and Rubrics</p><p class="eyebrow">Faculty activity · About 25 minutes</p><h1>AI Feedback Prompts for Quizzes and Rubrics</h1><p class="lede">Design prompts that make AI feedback specific, learning-focused, and grounded in evidence while keeping grading and instructional judgment with the educator.</p>
+<div class="activity-controls"><a class="button primary" href="AI_Feedback_Prompts_Quiz_Rubric_Activity.pdf" download>Download printable activity (PDF)</a><button class="button secondary" type="button" onclick="window.print()">Print this activity</button><a class="button secondary" href="resources.html#ai-feedback-prompts-quizzes-rubrics">Back to Resources</a></div></div></section>
+<section class="section"><div class="shell activity-wrap">
+<div class="activity-intro"><h2>What you will practice</h2><ul><li>Anchor feedback in a learning target, item, rubric criterion, or evidence.</li><li>Ask for a useful next step without giving away an answer or inventing evidence.</li><li>Set boundaries around scoring, privacy, accessibility, and educator review.</li></ul><p class="privacy-note">This page drafts prompt text in your browser. It does not send or save your entries. Use de-identified patterns or excerpts only if your institutional rules allow them. Do not enter names, student IDs, grades, or other protected information.</p></div>
+<div class="activity-panel"><h2>1. Diagnose a weak prompt</h2><p>Suppose an instructor asks an AI tool:</p><p class="weak-prompt">“Tell the student what they did wrong.”</p><p>What would you add to make the feedback more useful and bounded?</p>
+<fieldset class="question-set"><legend>Select the improvements you would make.</legend>
+<label><input type="checkbox" name="critique" value="target"><span>Name the learning target or criterion the feedback should address.</span></label>
+<label><input type="checkbox" name="critique" value="evidence"><span>Ground comments in the response or work provided, not assumptions about the student.</span></label>
+<label><input type="checkbox" name="critique" value="next"><span>Ask for one clear next step or guiding question.</span></label>
+<label><input type="checkbox" name="critique" value="limits"><span>State whether the tool may assign a grade or make a mastery decision.</span></label>
+<label><input type="checkbox" name="critique" value="privacy"><span>Use only information that is appropriate to share.</span></label>
+<button class="button secondary" type="button" id="critique-check">Review my choices</button><div class="feedback" id="critique-feedback" aria-live="polite"></div></fieldset>
+</div>
+<div class="activity-panel"><h2>2. Build a quiz-feedback prompt</h2><p>Use the fields to define what the feedback should teach. Describe a de-identified response pattern, not a student's identity.</p>
+<div class="field-grid">
+<label>Course or topic<input id="quiz-course" type="text"></label>
+<label>Learning target<input id="quiz-target" type="text"></label>
+<label>Quiz question or skill<textarea id="quiz-item" rows="3"></textarea></label>
+<label>Response pattern or likely misconception<textarea id="quiz-pattern" rows="3"></textarea></label>
+</div>
+<p class="privacy-note">Example direction: identify one point the response gets right, name the concept to revisit, and ask a guiding question without stating the answer.</p>
+<div class="activity-controls"><button class="button primary" id="build-quiz" type="button">Build quiz prompt</button></div>
+<label for="quiz-output"><strong>Quiz-feedback prompt draft</strong></label><textarea class="output-box" id="quiz-output" readonly aria-live="polite"></textarea>
+</div>
+<div class="activity-panel"><h2>3. Build a rubric-feedback prompt</h2><p>Connect feedback to a specific criterion and observable evidence. The prompt should not ask AI to grade or infer beyond the supplied work.</p>
+<div class="field-grid">
+<label>Course or assignment<input id="rubric-course" type="text"></label>
+<label>Rubric criterion<input id="rubric-criterion" type="text"></label>
+<label>Relevant rubric descriptor or expectation<textarea id="rubric-descriptor" rows="3"></textarea></label>
+<label>De-identified evidence from the work<textarea id="rubric-evidence" rows="3"></textarea></label>
+</div>
+<div class="activity-controls"><button class="button primary" id="build-rubric" type="button">Build rubric prompt</button></div>
+<label for="rubric-output"><strong>Rubric-feedback prompt draft</strong></label><textarea class="output-box" id="rubric-output" readonly aria-live="polite"></textarea>
+</div>
+<div class="activity-panel"><h2>4. Review before using</h2><p>Read each draft as an educator. A checklist can reveal gaps, but it cannot certify that feedback is accurate or appropriate.</p>
+<fieldset class="question-set checklist"><legend>For each prompt, check the items that apply.</legend>
+<label><input type="checkbox"><span>It names the learning target, question, or rubric criterion.</span></label>
+<label><input type="checkbox"><span>It grounds feedback in the supplied response or evidence.</span></label>
+<label><input type="checkbox"><span>It asks for a specific next step and avoids simply supplying the answer.</span></label>
+<label><input type="checkbox"><span>It tells the tool not to invent evidence, infer student traits, or make the grading decision.</span></label>
+<label><input type="checkbox"><span>It protects student privacy and supports accessible, respectful language.</span></label>
+<label><input type="checkbox"><span>An educator will review and revise feedback before students receive it.</span></label>
+</fieldset>
+<div class="note-box"><strong>Keep the human decision visible.</strong> AI can help draft formative comments. The instructor remains responsible for accuracy, alignment, accessibility, grades, and decisions about student learning.</div>
+</div>
+</div></section></main>
+<footer class="site-footer"><div class="shell footer-grid"><div><strong>Critical AI Literacy</strong><p>Research, teaching, and practice for higher education.</p></div><div><a href="resources.html">Resources</a><p>© <span id="year"></span> Critical AI Literacy</p></div></div></footer>
+<script>
+(()=>{const val=(id,placeholder)=>document.getElementById(id).value.trim()||placeholder;
+document.getElementById("critique-check").addEventListener("click",()=>{const checked=Array.from(document.querySelectorAll('input[name="critique"]:checked')).map(x=>x.value),box=document.getElementById("critique-feedback");if(!checked.length){box.textContent="Select one or more improvements to review.";box.classList.add("visible");return}const all=["target","evidence","next","limits","privacy"],missing=all.filter(x=>!checked.includes(x));box.textContent=missing.length?"Useful start. Also consider the missing safeguards: "+missing.map(x=>({target:"a learning target",evidence:"response evidence",next:"a guiding question or next step",limits:"grading and decision boundaries",privacy:"privacy limits"}[x])).join(", ")+". Add the learning target, evidence, next step, decision boundaries, and privacy limits that fit your task.":"You identified the key prompt components. Next, tailor the wording to the task and review any generated feedback yourself.";box.classList.add("visible")});
+document.getElementById("build-quiz").addEventListener("click",()=>{const text=["You are helping an instructor draft formative feedback for a quiz. Do not assign a grade, determine mastery, infer student traits, or invent information.","Course or topic: "+val("quiz-course","[course or topic]"),"Learning target: "+val("quiz-target","[learning target]"),"Quiz question or skill: "+val("quiz-item","[question or skill]"),"De-identified response pattern or misconception: "+val("quiz-pattern","[response pattern]"),"Use only the information above. Identify one accurate part if present, name the concept to revisit, and offer one guiding question or next step. Do not state the answer outright. If the information is insufficient, say what is missing. Use clear, respectful, accessible language.","Instructor: verify the feedback and revise it before sharing. The instructor makes all scoring and learning decisions."].join("\n\n");document.getElementById("quiz-output").value=text});
+document.getElementById("build-rubric").addEventListener("click",()=>{const text=["You are helping an instructor draft criterion-linked formative feedback. Do not assign a score or grade, determine mastery, compare students, infer traits, or invent evidence.","Course or assignment: "+val("rubric-course","[course or assignment]"),"Rubric criterion: "+val("rubric-criterion","[criterion]"),"Relevant descriptor or expectation: "+val("rubric-descriptor","[rubric descriptor]"),"De-identified evidence from the work: "+val("rubric-evidence","[observable evidence]"),"Use only the supplied criterion and evidence. Name one specific strength when supported, identify one gap relative to the criterion, and suggest one actionable next step. If evidence is insufficient, say so. Use clear, respectful, accessible language.","Instructor: check the alignment and accuracy, revise before sharing, and retain all grading and learning decisions."].join("\n\n");document.getElementById("rubric-output").value=text});
+})();
+</script></body></html>
