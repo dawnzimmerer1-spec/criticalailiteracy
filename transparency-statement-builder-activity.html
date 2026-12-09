@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A guided activity for drafting and reviewing a clear, accurate transparency statement about generative AI use.">
+<meta name="theme-color" content="#16263a">
+<title>Transparency Statement Builder Activity | Critical AI Literacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=site-logo">
+<style>
+.page-hero{padding:3.5rem 0 2rem;background:linear-gradient(180deg,#f6f2e9 0%,#fff 100%)}
+.activity-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,.8fr);gap:2rem;align-items:start}
+.activity-main{display:grid;gap:1rem}.activity-card{padding:1.2rem 1.3rem;border:1px solid rgba(22,38,58,.14);border-radius:1rem;background:#fff}
+.activity-card h2{font-size:1.2rem;margin:.1rem 0 .6rem}.activity-card label{display:grid;gap:.35rem;font-weight:700;margin:.8rem 0}
+.activity-card input[type=text],.activity-card textarea,.activity-card select{width:100%;padding:.7rem .8rem;border:1px solid rgba(22,38,58,.22);border-radius:.65rem;background:#fff;color:inherit;font:inherit}
+.activity-card textarea{min-height:76px;resize:vertical}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1rem}
+.scenario-list{display:grid;gap:.7rem}.scenario{display:grid;grid-template-columns:auto 1fr;gap:.65rem;padding:.75rem;border:1px solid rgba(22,38,58,.12);border-radius:.8rem;background:#f8faf9}.scenario input{margin-top:.25rem}.scenario p{margin:.25rem 0 0;font-weight:400}
+.output-box{padding:1.2rem;background:#16263a;color:#fff;border-radius:1rem}.output-box textarea{width:100%;min-height:155px;padding:1rem;border:0;border-radius:.7rem;font:inherit;line-height:1.55}.output-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.8rem}.review-list{display:grid;gap:.65rem}.review-list label{display:flex;align-items:flex-start;gap:.55rem;font-weight:400;margin:0}.review-list input{margin-top:.25rem}
+.activity-aside{position:sticky;top:6rem;display:grid;gap:1rem}.activity-aside .box{padding:1rem 1.15rem;border:1px solid rgba(22,38,58,.12);border-radius:1rem;background:#fff}.activity-aside h2{font-size:1.1rem}.privacy-note{padding:.8rem 1rem;border-left:4px solid #3f756f;background:#f4faf8}.status{min-height:1.5em}
+@media(max-width:900px){.activity-layout{grid-template-columns:1fr}.activity-aside{position:static}}
+@media(max-width:650px){.field-grid{grid-template-columns:1fr}}
+@media print{header,footer,.activity-aside,.output-actions,.no-print{display:none!important}.page-hero{padding:1rem 0}.activity-layout{display:block}.activity-card,.output-box{break-inside:avoid}.output-box{background:#fff;color:#000;border:1px solid #777}.output-box textarea{border:1px solid #777;min-height:100px}}
+</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="shell nav-wrap">
+<a class="brand" href="index.html" aria-label="Critical AI Literacy home"><img class="site-logo" src="critical-ai-literacy-logo.png" alt="Critical AI Literacy"></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="index.html#teaching">Teaching</a><a href="ai-use-decision-tree.html">Decision Tree</a><a href="prompt-verification-ladder.html">Verification Ladder</a><a href="transparency-statement-builder.html">Statement Builder</a><a href="resources.html" aria-current="page">Resources</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="shell"><p class="breadcrumbs"><a href="index.html">Home</a> / <a href="resources.html">Resources</a> / Transparency Statement Builder Activity</p><p class="eyebrow">Guided classroom activity</p><h1>Transparency Statement Builder Activity</h1><p class="lede">Practice describing what generative AI contributed, what you checked, and where your own judgment remained.</p><p><strong>Time:</strong> 20 to 25 minutes</p></div></section>
+<section class="section"><div class="shell activity-layout">
+<div class="activity-main">
+<div class="privacy-note"><strong>Start with the policy.</strong> Check your assignment or workplace requirements first. This statement does not replace any citation or disclosure your policy requires. You can use a sample scenario instead of sharing personal work. Your entries stay in this browser page and are not sent to a server.</div>
+<section class="activity-card"><h2>1. Choose a scenario</h2><p>Select a fictional example or describe your own task without private details.</p>
+<div class="scenario-list">
+<label class="scenario"><input type="radio" name="scenario" value="search"><span><strong>Search planning</strong><p>An AI tool suggested alternate keywords. You searched library databases, selected sources, and evaluated them yourself.</p></span></label>
+<label class="scenario"><input type="radio" name="scenario" value="revision"><span><strong>Revision feedback</strong><p>An AI tool identified unclear sentences. You chose what to revise, wrote the final wording, and retained responsibility for the argument.</p></span></label>
+<label class="scenario"><input type="radio" name="scenario" value="claim"><span><strong>Claim checking</strong><p>An AI tool explained a concept. You checked the explanation against course readings and an authoritative source, revised one point, and wrote your own analysis.</p></span></label>
+<label class="scenario"><input type="radio" name="scenario" value="own"><span><strong>My own work</strong><p>Use your own example without entering confidential or identifying details.</p></span></label>
+<label class="scenario"><input type="radio" name="scenario" value="none"><span><strong>No AI contribution</strong><p>Use this only if no generative AI tool contributed to the work.</p></span></label>
+</div></section>
+<section class="activity-card" id="details"><h2>2. Map the contribution</h2>
+<label>Work or assignment context
+<input id="context" type="text" value="this course assignment" autocomplete="off"></label>
+<div id="ai-fields">
+<div class="field-grid"><label>Tool or service, if relevant or required
+<input id="tool" type="text" placeholder="For example, ChatGPT" autocomplete="off"></label><label>Specific task
+<textarea id="task" placeholder="What did you ask the tool to do?"></textarea></label></div>
+<label>What did the AI provide? What did you keep, revise, or reject?
+<textarea id="action" placeholder="Describe your response to the output."></textarea></label>
+<label>What did you verify, and how?
+<textarea id="verify" placeholder="Name the claims, sources, or data you checked and how. If you did not verify factual content, say so."></textarea></label>
+<label>What decisions or responsibilities remained yours?
+<textarea id="responsibility" placeholder="For example, source selection, interpretation, analysis, or final conclusions."></textarea></label>
+<label>What limitation or boundary would help a reader understand the AI's role? <span class="print-note">Optional</span>
+<textarea id="boundary" placeholder="Add only details that matter to a reader."></textarea></label>
+</div>
+</section>
+<section class="activity-card"><h2>3. Draft and review</h2><p>Read the generated statement as a reader would. Keep only claims that accurately describe what happened.</p>
+<div class="output-box"><label for="output">Your draft statement</label><textarea id="output" readonly aria-describedby="status"></textarea><p id="status" class="status" aria-live="polite"></p><div class="output-actions"><button class="button primary" id="copy" type="button">Copy statement</button><button class="button secondary" id="print" type="button">Print this activity</button><button class="button light-button" id="reset" type="button">Reset</button></div></div>
+</section>
+<section class="activity-card"><h2>Review checklist</h2><div class="review-list">
+<label><input type="checkbox">Specific: Does it say what the AI did, not just name the tool?</label>
+<label><input type="checkbox">Accurate: Does it describe what you kept, changed, or rejected?</label>
+<label><input type="checkbox">Verifiable: Does it explain what you checked and how, or say when you did not check factual content?</label>
+<label><input type="checkbox">Responsibility: Does it identify the decisions and work that remained yours?</label>
+<label><input type="checkbox">Proportionate: Does it inform the reader without exposing private details?</label>
+<label><input type="checkbox">Policy fit: Does it follow the relevant assignment, workplace, or publication requirements?</label>
+</div><label>What wording could a reader misunderstand?
+<textarea id="reflection" placeholder="Name one point to revise."></textarea></label><label>What did you change after reviewing the statement?
+<textarea id="revision" placeholder="Record your revision or explain why the draft was already accurate."></textarea></label></section>
+</div>
+<aside class="activity-aside">
+<div class="box"><p class="label">Printed version</p><h2>Take the same activity to paper</h2><p>Download the accessible two-page worksheet and write directly on it.</p><p><a href="Transparency%20Statement%20Builder%20Activity/Transparency_Statement_Builder_Activity.pdf">Download print worksheet (PDF)</a></p><p><a href="Transparency%20Statement%20Builder%20Activity/Transparency_Statement_Builder_Activity.docx">Download editable worksheet (Word)</a></p></div>
+<div class="box"><p class="label">Statement Builder</p><h2>Want a blank builder?</h2><p>Use the companion tool to draft a statement without the scenario and reflection activity.</p><a href="transparency-statement-builder.html">Open the Transparency Statement Builder</a></div>
+<div class="box"><p class="label">Debrief</p><p>What did your first draft leave unclear? Which detail made it more useful? What would change if the AI contribution were larger, smaller, or different?</p></div>
+</aside>
+</div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-grid"><div><strong>Critical AI Literacy</strong><p>Research, teaching, and practice for higher education.</p></div><div><p><a href="resources.html">Resources</a></p><p>c <span id="year"></span> Critical AI Literacy</p></div></div></footer>
+<script>
+(()=>{
+const ids=['context','tool','task','action','verify','responsibility','boundary'];
+const fields=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
+const output=document.getElementById('output');
+const status=document.getElementById('status');
+const aiFields=document.getElementById('ai-fields');
+const contextLabels={'this course assignment':'this course assignment','this research or scholarly work':'this research or scholarly work','this presentation or teaching material':'this presentation or teaching material'};
+function update(){
+ const selected=document.querySelector('input[name="scenario"]:checked')?.value;
+ const noAI=selected==='none';
+ aiFields.hidden=noAI;
+ if(noAI){output.value=`No generative AI tools contributed to ${fields.context.value.trim()||'this work'}.`;status.textContent='Use this statement only if it is accurate.';return;}
+ const parts=[];
+ const ctx=fields.context.value.trim()||'[name the work or context]';
+ const tool=fields.tool.value.trim()||'a generative AI tool';
+ const task=fields.task.value.trim()||'[describe the task]';
+ parts.push(`For ${ctx}, I used ${tool} to ${task}.`);
+ if(fields.action.value.trim())parts.push(fields.action.value.trim());
+ if(fields.verify.value.trim())parts.push(`I checked ${fields.verify.value.trim()}.`);
+ else parts.push('[Add how you checked factual content, or state accurately that you did not verify it.]');
+ if(fields.responsibility.value.trim())parts.push(`I remained responsible for ${fields.responsibility.value.trim()}.`);
+ else parts.push('[Name the decisions and work that remained yours.]');
+ if(fields.boundary.value.trim())parts.push(fields.boundary.value.trim());
+ output.value=parts.join(' ');
+ const missing=[]; if(!fields.task.value.trim())missing.push('specific task');if(!fields.verify.value.trim())missing.push('verification');if(!fields.responsibility.value.trim())missing.push('your responsibilities');
+ status.textContent=missing.length?`Complete or revise these placeholders before sharing: ${missing.join(', ')}.`:'Review each sentence for accuracy and fit with your policy before sharing.';
+}
+const examples={
+ search:{context:'this course assignment',tool:'ChatGPT',task:'suggest alternate keywords for my database search',action:'I selected two useful terms and discarded the other suggestions.',verify:'the terms in library databases and evaluated the sources directly',responsibility:'the research question, source selection, evidence evaluation, and conclusions',boundary:''},
+ revision:{context:'this course assignment',tool:'ChatGPT',task:'identify sentences that might be unclear',action:'I used some feedback to revise my own wording and rejected suggestions that changed my meaning.',verify:'the accuracy of factual claims against my course readings',responsibility:'the argument, interpretation, and final wording',boundary:''},
+ claim:{context:'this course assignment',tool:'ChatGPT',task:'explain a concept from the course',action:'I revised one point after checking it against the assigned reading.',verify:'the explanation against the assigned reading and an authoritative source',responsibility:'the analysis, source choice, and final conclusion',boundary:''},
+ own:{context:'my work',tool:'',task:'',action:'',verify:'',responsibility:'',boundary:''}
+};
+document.querySelectorAll('input[name="scenario"]').forEach(r=>r.addEventListener('change',()=>{if(examples[r.value])for(const [k,v] of Object.entries(examples[r.value]))fields[k].value=v;if(r.value==='none')for(const k of ['tool','task','action','verify','responsibility','boundary'])fields[k].value='';update();}));
+Object.values(fields).forEach(el=>el.addEventListener('input',update));
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(output.value);status.textContent='Statement copied. Review it and check your policy before sharing.';}catch{output.focus();output.select();status.textContent='Select the text and copy it with your keyboard.';}});
+document.getElementById('print').addEventListener('click',()=>window.print());
+document.getElementById('reset').addEventListener('click',()=>{document.querySelectorAll('input[name="scenario"]').forEach(r=>r.checked=false);document.querySelectorAll('.review-list input').forEach(c=>c.checked=false);for(const el of Object.values(fields))el.value='';fields.context.value='this course assignment';document.getElementById('reflection').value='';document.getElementById('revision').value='';update();status.textContent='Activity reset.';});
+update();
+})();
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+
