@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive Hallucination Spotting activity. Practice checking AI-style claims with the Verification Ladder.">
+<meta name="theme-color" content="#16263a">
+<title>Hallucination Spotting Activity | Critical AI Literacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=site-logo">
+<style>
+.activity-hero{background:#f1f4f5;padding:3rem 0 2.5rem}.activity-hero h1,.activity-card h2{font-family:"Source Serif 4",Georgia,serif}.activity-hero h1{max-width:18ch}.activity-card{background:#fff;border:1px solid #d9e0e3;border-radius:1rem;padding:clamp(1.1rem,3vw,2rem);margin:1.5rem 0;box-shadow:0 8px 24px rgba(22,38,58,.05)}.activity-card h2{margin-top:0}.activity-card h3{margin-top:1.25rem}.ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.6rem;list-style:none;padding:0}.ladder li{background:#f6f3ed;border-left:4px solid #a75a35;padding:.75rem;border-radius:.3rem}.ladder strong{display:block}.claim{border-top:1px solid #d9e0e3;padding:1.25rem 0}.claim:first-of-type{border-top:0}.claim blockquote{margin:.75rem 0;padding:.8rem 1rem;border-left:4px solid #a75a35;background:#f8f6f1}.source-notes{background:#f6f3ed;padding:1rem 1.25rem;border-radius:.5rem}.source-notes li{margin:.45rem 0}.answer{margin-top:.75rem;padding:.75rem;border-left:4px solid #54705b;background:#edf4ee}.answer[hidden]{display:none}.response{width:100%;min-height:6rem;padding:.75rem;border:1px solid #83919b;border-radius:.4rem;font:inherit}.choice-list{display:grid;gap:.35rem}.choice-list label{display:flex;gap:.55rem;align-items:flex-start;padding:.55rem;border-radius:.35rem}.choice-list label:hover{background:#f1f4f5}.inline-field{display:grid;gap:.45rem;margin:.8rem 0}.feedback{min-height:1.5em;font-weight:600;color:#264b35}.button-row button{font:inherit;cursor:pointer}.notice{border-left:4px solid #a75a35;background:#f8f6f1;padding:1rem 1.25rem;border-radius:.3rem}.fine-print{font-size:.94rem;color:#4c5962}.resource-link{display:inline-block;margin-top:.5rem}
+</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="shell nav-wrap">
+<a class="brand" href="index.html" aria-label="Critical AI Literacy home"><img class="site-logo" src="critical-ai-literacy-logo.png" alt="Critical AI Literacy"></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+<a href="index.html#about">Start Here</a><a href="index.html#frameworks">Frameworks</a><a href="index.html#teaching">Teaching</a><a href="index.html#verification">Verification</a><a href="index.html#research">Research</a><a href="resources.html" aria-current="page">Resources</a><a href="index.html#project">Project</a><a href="cv.html">CV</a>
+</nav></div></header>
+<main id="main">
+<section class="activity-hero"><div class="shell">
+<p class="eyebrow">Interactive classroom activity · about 20 minutes</p>
+<h1>Hallucination <span>Spotting</span></h1>
+<p class="lede">Use the Verification Ladder to check AI-style claims one at a time. Some claims are wrong, some are partly right, and some are supported. Your job is to find out which.</p>
+<p><a href="resources.html#hallucination-spotting">← Back to Resources</a> · <a href="Hallucination%20Spotting%20Activity/Hallucination_Spotting_Worksheet.docx">Download the worksheet</a></p>
+</div></section>
+<section class="section"><div class="shell">
+<div class="notice"><strong>Before you begin:</strong> The passages below are constructed examples. Errors were inserted on purpose. Source notes paraphrase the cited sources’ published abstracts. This is practice, not a graded accuracy test. Your responses stay in this browser page and are not sent to a server.</div>
+<section class="activity-card" aria-labelledby="ladder-title">
+<h2 id="ladder-title">The Verification Ladder</h2>
+<ol class="ladder">
+<li><strong>1. Isolate</strong>Pull out one claim.</li><li><strong>2. Classify</strong>Fact, statistic, interpretation, or opinion?</li>
+<li><strong>3. Source</strong>Where does this information live?</li><li><strong>4. Test</strong>Does the source say it?</li>
+<li><strong>5. Revise</strong>Fix it, cite it, or drop it.</li>
+</ol>
+</section>
+<section class="activity-card" aria-labelledby="round1">
+<p class="eyebrow">Round 1 · Watch it done</p><h2 id="round1">One claim, five moves</h2>
+<p><strong>Constructed AI-style summary:</strong> “A 2023 study in the <em>International Journal for Educational Integrity</em> tested 22 AI-text detectors. The authors concluded that the tools are reliable enough to serve as primary evidence in misconduct cases.”</p>
+<p><strong>Claim to check:</strong> The study tested 22 AI-text detectors.</p>
+<details class="source-notes"><summary>Open the source notes</summary><ul><li>The study covered 12 publicly available tools and two commercial systems, Turnitin and PlagiarismCheck, for 14 total.</li><li>The authors concluded the available detection tools are neither accurate nor reliable.</li><li>The tools showed a main bias toward classifying output as human-written rather than detecting AI-generated text.</li><li>Content obfuscation techniques significantly worsened the tools’ performance.</li></ul><p><a href="https://doi.org/10.1007/s40979-023-00146-z" target="_blank" rel="noopener noreferrer">Open the article record</a>. Notes paraphrase the published abstract.</p></details>
+<details class="answer"><summary>See the worked check</summary>
+<ol><li><strong>Isolate:</strong> “The study tested 22 AI-text detectors.”</li><li><strong>Classify:</strong> A statistic, so check the count against the study.</li><li><strong>Source:</strong> The article’s abstract or methods, not another AI response.</li><li><strong>Test:</strong> The notes list 12 public tools plus 2 commercial systems, totaling 14. The claim says 22, so it is wrong.</li><li><strong>Revise:</strong> “The study tested 14 detection tools (Weber-Wulff et al., 2023).”</li></ol>
+<p>The second claim in the passage also reverses the authors’ conclusion. Their article says the available tools were neither accurate nor reliable. Both claims sound confident. Confidence is not evidence.</p></details>
+</section>
+<section class="activity-card" aria-labelledby="round2">
+<p class="eyebrow">Round 2 · Share the work</p><h2 id="round2">Test three claims</h2>
+<p>For each claim, read the source notes, choose the result that best fits, and write a correction or a reason to drop it.</p>
+<div class="source-notes"><h3>Source notes: Tewell and Angell (2015)</h3><ul><li>Participants: 86 students in seven introductory English composition classes at a large urban university in the northeastern United States.</li><li>Each class visited the library twice. The experimental group received instruction with two online games; the control group received the same lesson plan with a lecture in place of the games.</li><li>The games group improved significantly more from pre-test to post-test on identifying citation types and on keyword and synonym development.</li><li>The authors concluded that online games concerning two frequently challenging research practices can be successfully applied in library instruction.</li></ul><p>Tewell, E. C., &amp; Angell, K. (2015). <em>Far from a trivial pursuit: Assessing the effectiveness of games in information literacy instruction.</em> <em>Evidence Based Library and Information Practice, 10</em>(1), 20–33. <a href="https://doi.org/10.18438/B8B60X" target="_blank" rel="noopener noreferrer">https://doi.org/10.18438/B8B60X</a></p></div>
+<div class="claim" data-check>
+<h3>Claim 1 · classify: fact</h3><blockquote>“Tewell and Angell (2015) studied 86 students across seven introductory English composition classes at a community college in the Southeast.”</blockquote>
+<fieldset><legend>What did the source support?</legend><div class="choice-list">
+<label><input type="radio" name="h-claim1" value="supported"> Supported by the source</label>
+<label><input type="radio" name="h-claim1" value="partly"> Partly supported: some details are right and some are wrong</label>
+<label><input type="radio" name="h-claim1" value="contradicted"> Contradicted by the source</label>
+<label><input type="radio" name="h-claim1" value="not-said"> The source does not say</label>
+<label><input type="radio" name="h-claim1" value="not-found"> No source was found</label>
+</div></fieldset>
+<label class="inline-field">What in the notes led you to that answer?<textarea class="response" name="h-reason1"></textarea></label>
+<label class="inline-field">Revise the sentence so it matches the source, with a citation. If you would drop it, explain why.<textarea class="response" name="h-revision1"></textarea></label>
+<p class="feedback" data-feedback-for="h-claim1" aria-live="polite"></p>
+<details class="answer"><summary>Reveal a check</summary><p><strong>Best fit: partly supported.</strong> The count, class type, and region are wrong. The students were at a large urban university in the northeastern United States, not a community college in the Southeast.</p><p>Possible revision: “Tewell and Angell (2015) studied 86 students in seven introductory English composition classes at a large urban university in the northeastern United States.”</p></details>
+</div>
+<div class="claim" data-check>
+<h3>Claim 2 · classify: fact</h3><blockquote>“Students who played online games during library instruction improved significantly more on keyword development and on identifying citation types than students who heard a lecture.”</blockquote>
+<fieldset><legend>What did the source support?</legend><div class="choice-list">
+<label><input type="radio" name="h-claim2" value="supported"> Supported by the source</label>
+<label><input type="radio" name="h-claim2" value="partly"> Partly supported: some details are right and some are wrong</label>
+<label><input type="radio" name="h-claim2" value="contradicted"> Contradicted by the source</label>
+<label><input type="radio" name="h-claim2" value="not-said"> The source does not say</label>
+<label><input type="radio" name="h-claim2" value="not-found"> No source was found</label>
+</div></fieldset>
+<label class="inline-field">What in the notes led you to that answer?<textarea class="response" name="h-reason2"></textarea></label>
+<label class="inline-field">Write the sentence you would use, with a citation.<textarea class="response" name="h-revision2"></textarea></label>
+<p class="feedback" data-feedback-for="h-claim2" aria-live="polite"></p>
+<details class="answer"><summary>Reveal a check</summary><p><strong>Best fit: supported.</strong> The abstract reports greater pre-test to post-test improvement for the games group on citation-type identification and keyword and synonym development.</p><p>Possible wording: “Students in the games group improved more on identifying citation types and developing keywords and synonyms than students in the lecture group (Tewell &amp; Angell, 2015).”</p></details>
+</div>
+<div class="claim" data-check>
+<h3>Claim 3 · classify: interpretation</h3><blockquote>“The authors concluded that games improve information literacy skills in all areas and should replace lecture-based instruction.”</blockquote>
+<fieldset><legend>What did the source support?</legend><div class="choice-list">
+<label><input type="radio" name="h-claim3" value="supported"> Supported by the source</label>
+<label><input type="radio" name="h-claim3" value="partly"> Partly supported: some details are right and some are wrong</label>
+<label><input type="radio" name="h-claim3" value="contradicted"> Contradicted by the source</label>
+<label><input type="radio" name="h-claim3" value="not-said"> The source does not say</label>
+<label><input type="radio" name="h-claim3" value="not-found"> No source was found</label>
+</div></fieldset>
+<label class="inline-field">What in the notes led you to that answer?<textarea class="response" name="h-reason3"></textarea></label>
+<label class="inline-field">Revise the sentence so it matches the source, with a citation. If you would drop it, explain why.<textarea class="response" name="h-revision3"></textarea></label>
+<p class="feedback" data-feedback-for="h-claim3" aria-live="polite"></p>
+<details class="answer"><summary>Reveal a check</summary><p><strong>Best fit: the source does not say.</strong> The study found gains in two research practices and concluded that games can be applied to instruction. It did not claim gains in every information-literacy area or recommend replacing lectures.</p><p>Possible revision: “The findings support using online games to teach two research practices: identifying citation types and developing keywords and synonyms (Tewell &amp; Angell, 2015).”</p></details>
+</div>
+</section>
+<section class="activity-card" aria-labelledby="round3">
+<p class="eyebrow">Round 3 · You run it</p><h2 id="round3">Check a short AI-style answer</h2>
+<p>A student asked an AI tool, “What does research say about librarians’ AI literacy?” This constructed answer includes claims to sort and test:</p>
+<blockquote><p>[1] Librarians have a central role in teaching AI literacy.</p><p>[2] A 2024 survey of 760 academic library employees found that respondents rated their own understanding of AI concepts as high and reported extensive hands-on experience with AI tools (Lo, 2024).</p><p>[3] Similar results appear in a 2023 study of AI readiness among public librarians (Brennagh &amp; Valdoss, 2023, <em>Journal of Digital Pedagogy, 14</em>(2), 55–71).</p><p>[4] Respondents also emphasized the need for comprehensive training and ethical guidelines.</p></blockquote>
+<fieldset><legend>Step 1 · Isolate: which sentences contain checkable claims?</legend><p>Choose one response for each sentence. A framing statement may express an interpretation or opinion without making a claim that a source can settle by itself.</p>
+<div class="choice-list">
+<label>Sentence 1 <select name="h-s1" data-answer="framing"><option value="">Choose…</option><option value="checkable">Checkable claim</option><option value="framing">Framing or opinion, not directly checkable</option></select></label>
+<label>Sentence 2 <select name="h-s2" data-answer="checkable"><option value="">Choose…</option><option value="checkable">Checkable claim</option><option value="framing">Framing or opinion, not directly checkable</option></select></label>
+<label>Sentence 3 <select name="h-s3" data-answer="checkable"><option value="">Choose…</option><option value="checkable">Checkable claim</option><option value="framing">Framing or opinion, not directly checkable</option></select></label>
+<label>Sentence 4 <select name="h-s4" data-answer="checkable"><option value="">Choose…</option><option value="checkable">Checkable claim</option><option value="framing">Framing or opinion, not directly checkable</option></select></label>
+</div></fieldset>
+<p class="feedback" data-feedback-for="h-s1" aria-live="polite"></p><p class="feedback" data-feedback-for="h-s2" aria-live="polite"></p><p class="feedback" data-feedback-for="h-s3" aria-live="polite"></p><p class="feedback" data-feedback-for="h-s4" aria-live="polite"></p>
+<details class="source-notes"><summary>Open source materials and the search scenario</summary>
+<h3>Lo (2024), for sentences 2 and 4</h3><ul><li>Participants: 760 academic library employees, predominantly in the United States.</li><li>Findings: modest self-rated understanding of AI concepts, limited hands-on experience with AI tools, and gaps in discussing ethical implications and collaborating on AI projects.</li><li>Readiness for implementation appeared low, even though respondents recognized benefits.</li><li>Respondents emphasized the need for comprehensive training and the establishment of ethical guidelines.</li></ul><p>Lo, L. S. (2024). <em>Evaluating AI literacy in academic libraries: A survey study with a focus on U.S. employees.</em> <em>College &amp; Research Libraries.</em> <a href="https://crl.acrl.org/index.php/crl/article/view/26409/34344" target="_blank" rel="noopener noreferrer">Read the article</a>. Notes paraphrase the published abstract.</p>
+<h3>Search scenario, for sentence 3</h3><p>This is an imagined scenario, not a live search result. Imagine that searches for the exact title, the two authors together, the journal, its volume, and its pages all return no matching record. A real check would also try the author names separately and the title in quotation marks.</p></details>
+<div class="claim"><h3>Sentence 2 · statistic / fact</h3><p>It says the survey respondents rated their understanding as high and reported extensive hands-on experience.</p>
+<label class="inline-field">Test result<select name="h-test2"><option value="">Choose…</option><option>Supported by the source</option><option>Partly supported</option><option>Contradicted by the source</option><option>The source does not say</option><option>No source was found</option></select></label>
+<label class="inline-field">Revise the sentence so it matches the notes, with a citation.<textarea class="response" name="h-revision4"></textarea></label>
+<p class="feedback" data-feedback-for="h-test2" aria-live="polite"></p>
+<details class="answer"><summary>Reveal a check</summary><p><strong>Best fit: contradicted by the source.</strong> The notes describe modest self-rated understanding and limited hands-on experience, the opposite of “high” and “extensive.”</p><p>Possible revision: “A 2024 survey of 760 academic library employees found modest self-rated understanding of AI concepts and limited hands-on experience with AI tools (Lo, 2024).”</p></details></div>
+<div class="claim"><h3>Sentence 3 · fact</h3><p>The answer cites a supposed 2023 public-librarian study. Use the search scenario above.</p>
+<label class="inline-field">Test result<select name="h-test3"><option value="">Choose…</option><option>Supported by the source</option><option>Partly supported</option><option>Contradicted by the source</option><option>The source does not say</option><option>No source was found</option></select></label>
+<label class="inline-field">What should the student do? Explain whether to keep, correct, or drop the claim.<textarea class="response" name="h-revision5"></textarea></label>
+<p class="feedback" data-feedback-for="h-test3" aria-live="polite"></p>
+<details class="answer"><summary>Reveal a check</summary><p><strong>Best fit: no source was found.</strong> The scenario’s searches find no matching record. A real student would run those searches, record what they tried, and avoid citing an unverified reference. Do not treat this imagined result as a real search.</p></details></div>
+<div class="claim"><h3>Sentence 4 · fact</h3><p>It says respondents emphasized the need for comprehensive training and ethical guidelines.</p>
+<label class="inline-field">Test result<select name="h-test4"><option value="">Choose…</option><option>Supported by the source</option><option>Partly supported</option><option>Contradicted by the source</option><option>The source does not say</option><option>No source was found</option></select></label>
+<label class="inline-field">Write the sentence you would use, with a citation.<textarea class="response" name="h-revision6"></textarea></label>
+<p class="feedback" data-feedback-for="h-test4" aria-live="polite"></p>
+<details class="answer"><summary>Reveal a check</summary><p><strong>Best fit: supported by the source.</strong> The notes report that respondents emphasized comprehensive training and ethical guidelines. Verification can confirm a claim too.</p></details></div>
+<label class="inline-field">Compare your prediction with what you found. Where did the wrong details sit?<textarea class="response" name="h-prediction"></textarea></label>
+</section>
+<section class="activity-card" aria-labelledby="reflection-title">
+<h2 id="reflection-title">Process reflection</h2>
+<label class="inline-field">Which step of the Ladder was hardest for you, and why?<textarea class="response" name="h-reflection1"></textarea></label>
+<label class="inline-field">Where did you want to just trust the AI?<textarea class="response" name="h-reflection2"></textarea></label>
+<label class="inline-field">Name one real assignment where you will use the Ladder. What is the first claim you will check?<textarea class="response" name="h-reflection3"></textarea></label>
+<p class="fine-print">Fluent is not verified. Go to where the information lives, check each detail, and do not cite a source you cannot find.</p>
+<div class="button-row"><button class="button primary" type="button" id="copyResponses">Copy my responses</button> <button class="button secondary" type="button" onclick="window.print()">Print this activity</button> <button class="button secondary" type="reset" form="activityForm">Clear my responses</button></div>
+<p id="copyStatus" class="feedback" aria-live="polite"></p>
+</section>
+<p class="fine-print">Source notes paraphrase published abstracts. Read the linked sources for full context. The sample searches for fabricated citations are fictional scenarios, not live search results. <a href="resources.html#hallucination-spotting">Back to the worksheet and other resources</a>.</p>
+</div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-grid"><div><strong>Critical AI Literacy</strong><p>Research, teaching, and practice for higher education.</p></div><div><p><a href="index.html">Home</a> · <a href="resources.html">Resources</a></p><p>© <span id="year"></span> Critical AI Literacy</p></div></div></footer>
+<script src="script.js"></script>
+<script>
+const answerMessages={
+"h-claim1":{partly:"Partly supported: 86 students and seven classes match, but the institution type and region do not."},
+"h-claim2":{supported:"Supported: the source reports those two areas of greater improvement."},
+"h-claim3":{"not-said":"The source does not make a claim about all information-literacy skills or replacing lectures."},
+"h-test2":{ "Contradicted by the source":"The source describes modest understanding and limited hands-on experience, not high understanding and extensive experience."},
+"h-test3":{"No source was found":"The search scenario has no matching record. In a real activity, conduct and document the searches yourself."},
+"h-test4":{ "Supported by the source":"Supported: the notes report respondents’ call for training and ethical guidelines."}
+};
+const correctValues={"h-claim1":"partly","h-claim2":"supported","h-claim3":"not-said","h-test2":"Contradicted by the source","h-test3":"No source was found","h-test4":"Supported by the source"};
+document.querySelectorAll('input[type="radio"][name^="h-claim"]').forEach(input=>input.addEventListener("change",()=>{
+ const msg=answerMessages[input.name]?.[input.value]||"That choice differs from the worksheet's best-fit reading. Recheck the source notes and explain your reasoning.";
+ const out=document.querySelector('[data-feedback-for="'+input.name+'"]'); if(out) out.textContent=msg;
+}));
+document.querySelectorAll("select[data-answer],select[name^='h-test']").forEach(select=>select.addEventListener("change",()=>{
+ const expected=select.dataset.answer;
+ const out=document.querySelector('[data-feedback-for="'+select.name+'"]');
+ if(!out)return;
+ if(expected){out.textContent=select.value? (select.value===expected?"That is a reasonable classification. Move to the related claims and test them against the source notes.":"Try again: ask whether a source could settle the sentence directly."):"";}
+ else {const msg=answerMessages[select.name]?.[select.value];out.textContent=select.value? (msg||"Recheck the source notes. The options are there to guide reasoning, not score you."):"";}
+}));
+const form=document.createElement("form"); form.id="activityForm"; form.addEventListener("reset",()=>{setTimeout(()=>document.querySelectorAll(".feedback").forEach(p=>p.textContent=""),0);});
+document.querySelector("main .section .shell").prepend(form);
+document.querySelectorAll("main .section .shell > section.activity-card").forEach(card=>{if(card!==form)form.append(card);});
+document.getElementById("copyResponses").addEventListener("click",async()=>{
+ const lines=[];
+ document.querySelectorAll("textarea").forEach(area=>{if(area.value.trim())lines.push(area.labels?.[0]?.innerText?.trim()+"\n"+area.value.trim());});
+ document.querySelectorAll("input[type=radio]:checked, select").forEach(field=>{if(field.value)lines.push(field.name+": "+(field.labels?.[0]?.innerText||field.value).trim());});
+ const text=lines.join("\n\n")||"No responses entered.";
+ try{await navigator.clipboard.writeText(text);document.getElementById("copyStatus").textContent="Responses copied. They remain in your browser unless you choose to share them.";}catch{document.getElementById("copyStatus").textContent="Copy was unavailable. Use Print to save or print your responses.";}
+});
+</script>
+</body></html>
