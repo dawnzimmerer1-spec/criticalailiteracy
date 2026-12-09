@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive and printable AI Reference Carousel for practicing learner-centered reference conversations about generative AI.">
+<title>AI Reference Carousel Station Cards | Critical AI Literacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.activity-hero{padding:3.5rem 0 2rem;background:linear-gradient(180deg,#f6f2e9 0%,#fff 100%)}
+.activity-wrap{max-width:980px}.breadcrumbs{font-size:.9rem;margin-bottom:1rem}
+.activity-intro,.activity-panel{padding:1.25rem 1.4rem;border:1px solid rgba(22,38,58,.14);border-radius:1rem;background:#fff;margin:1.1rem 0}
+.activity-panel h2{font-size:1.3rem;margin:.1rem 0 .65rem}.activity-panel h3{font-size:1.05rem;margin:.5rem 0}
+.activity-controls{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}
+.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.role{padding:1rem;border-radius:.7rem;background:#f2f7f5}
+.station-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.station-card{border:1px solid rgba(22,38,58,.18);border-top:5px solid #2e6f73;border-radius:.8rem;background:#fff;padding:1.15rem;break-inside:avoid}
+.station-card h2{font-family:var(--serif);font-size:1.35rem;line-height:1.2;margin:.15rem 0 .55rem}
+.station-number{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#24595d}
+.station-card .scenario{background:#f4f6f5;border-left:3px solid #bb6b43;padding:.65rem .8rem;border-radius:.3rem}
+.station-card ul{padding-left:1.2rem}.station-card li{margin:.35rem 0}
+.response-label{display:block;font-weight:700;margin-top:.8rem}
+.response{display:block;width:100%;min-height:4.5rem;margin-top:.35rem;padding:.6rem;border:1px solid #9aa7aa;border-radius:.4rem;font:inherit;line-height:1.4}
+.progress{font-weight:700}.quiet{color:#52606b;font-size:.94rem}
+.review-list{display:grid;gap:.45rem}.review-list label{display:flex;align-items:flex-start;gap:.55rem}
+@media(max-width:680px){.station-list,.role-grid{grid-template-columns:1fr}}
+@media print{
+ @page{size:letter;margin:.55in}
+ body{background:#fff;color:#111;font-size:10.5pt}
+ .site-header,.site-footer,.breadcrumbs,.activity-controls,.screen-only,.skip-link{display:none!important}
+ .activity-hero{padding:0;background:#fff}.activity-hero h1{font-size:25pt}
+ .activity-wrap,.shell{width:100%;max-width:none}
+ .activity-intro,.activity-panel{padding:.7rem;border:1px solid #999;border-radius:0;margin:.6rem 0}
+ .station-list{display:block}
+ .station-card{border:1px solid #555;border-top:4px solid #24595d;border-radius:0;padding:.8rem;margin:.4rem 0 .7rem;break-inside:avoid;page-break-inside:avoid}
+ .station-card h2{font-size:15pt}.station-card .scenario{background:#f3f3f3}
+ .response{min-height:1.05in;border:1px solid #666;background:#fff}
+ .role-grid{grid-template-columns:repeat(3,1fr);gap:.4rem}
+ a{color:#111;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="shell nav-wrap">
+<a class="brand" href="index.html" aria-label="Critical AI Literacy home"><img class="site-logo" src="critical-ai-literacy-logo.png" alt="Critical AI Literacy"></a>
+<nav class="site-nav" aria-label="Primary navigation"><a href="index.html#teaching">Teaching</a><a href="resources.html#ai-reference-carousel-station-cards" aria-current="page">Resources</a></nav>
+</div></header>
+<main id="main">
+<section class="activity-hero"><div class="shell activity-wrap">
+<p class="breadcrumbs"><a href="index.html">Home</a> / <a href="resources.html">Resources</a> / AI Reference Carousel</p>
+<p class="eyebrow">Practice activity · about 25–35 minutes</p>
+<h1>AI Reference Carousel Station Cards</h1>
+<p class="lede">Practice a learner-centered reference conversation about generative AI. Move through seven stations to clarify the learner’s need, explore options, check evidence, and agree on a useful next step.</p>
+<div class="activity-controls">
+<a class="button primary" href="#online-carousel">Start the online carousel</a>
+<a class="button secondary" href="#printable-stations">Go to print-ready station cards</a>
+<button class="button secondary" type="button" onclick="window.print()">Print / Save as PDF</button>
+<a class="button secondary" href="resources.html#ai-reference-carousel-station-cards">Back to Resources</a>
+</div>
+</div></section>
+<section class="section"><div class="shell activity-wrap">
+<div class="activity-intro">
+<h2>How to use the carousel</h2>
+<p>Work in pairs or groups of three. Spend about three minutes at each station, then rotate roles or move to the next card. One person plays the learner, one plays the librarian, and an observer listens for open questions and a clear next step. For a shorter class, choose any three or four stations.</p>
+<div class="role-grid">
+<div class="role"><strong>Learner</strong><br>Use the scenario and answer naturally. You may add a realistic concern.</div>
+<div class="role"><strong>Librarian</strong><br>Ask the station questions, listen, and avoid jumping straight to a tool or answer.</div>
+<div class="role"><strong>Observer</strong><br>Notice what helped clarify the need and what the librarian should ask next.</div>
+</div>
+<p class="quiet">You can use the fictional scenario throughout or substitute a real, non-sensitive learning task. Do not enter student records, private work, or identifying information into an AI tool.</p>
+</div>
+<div class="activity-panel" id="online-carousel">
+<h2>Online carousel</h2>
+<p>Use the response boxes to jot down key moves or questions. Your notes remain in this browser page and are not sent to a server.</p>
+<p class="progress" id="progress" aria-live="polite">Stations visited: 0 of 7</p>
+<div class="activity-controls screen-only"><button class="button secondary" id="clear-notes" type="button">Clear my notes</button></div>
+</div>
+<div class="station-list" id="printable-stations">
+<article class="station-card" data-station="1">
+<p class="station-number">Station 1 · Clarify the request</p>
+<h2>“Can AI help me with this?”</h2>
+<p class="scenario"><strong>Learner says:</strong> “I have a paper due, and I’m not sure whether AI can help.”</p>
+<p><strong>Ask:</strong></p><ul><li>What is the assignment asking you to learn or produce?</li><li>Which part feels unclear or difficult right now?</li><li>What has your instructor said about AI for this task?</li></ul>
+<p><strong>Try:</strong> Restate the learner’s goal in plain language before recommending a resource or tool.</p>
+<label class="response-label" for="r1">A question or response that would help:</label><textarea class="response" id="r1" data-note="r1"></textarea>
+</article>
+<article class="station-card" data-station="2">
+<p class="station-number">Station 2 · Identify the real information need</p>
+<h2>“I need sources about AI.”</h2>
+<p class="scenario"><strong>Learner says:</strong> “My topic is AI. I need sources for my assignment.”</p>
+<p><strong>Ask:</strong></p><ul><li>What question, claim, or decision are you working toward?</li><li>Who or what is the assignment focused on?</li><li>What would count as a useful source for this purpose?</li></ul>
+<p><strong>Try:</strong> Help narrow the topic without narrowing it so much that a meaningful inquiry disappears.</p>
+<label class="response-label" for="r2">A question or response that would help:</label><textarea class="response" id="r2" data-note="r2"></textarea>
+</article>
+<article class="station-card" data-station="3">
+<p class="station-number">Station 3 · Surface prior knowledge and uncertainty</p>
+<h2>“The answer sounds right.”</h2>
+<p class="scenario"><strong>Learner says:</strong> “An AI answer explained the issue clearly, so I think I understand it.”</p>
+<p><strong>Ask:</strong></p><ul><li>What part seems clear, and what still feels uncertain?</li><li>Which claim would matter most to verify?</li><li>What would you expect to see if that claim were well supported?</li></ul>
+<p><strong>Try:</strong> Treat uncertainty as a useful starting point, not a failure.</p>
+<label class="response-label" for="r3">A question or response that would help:</label><textarea class="response" id="r3" data-note="r3"></textarea>
+</article>
+<article class="station-card" data-station="4">
+<p class="station-number">Station 4 · Choose a search path</p>
+<h2>“AI gave me these citations.”</h2>
+<p class="scenario"><strong>Learner says:</strong> “The chatbot gave me a list of articles. Can I use them?”</p>
+<p><strong>Ask:</strong></p><ul><li>Have you located any of the items in the library catalog or a database?</li><li>What details can you confirm: author, title, journal, date, or DOI?</li><li>What search terms could help you find independent records?</li></ul>
+<p><strong>Try:</strong> Use AI, library search tools, and scholarly indexes as different routes. Do not treat a generated citation as proof that a source exists.</p>
+<label class="response-label" for="r4">A question or response that would help:</label><textarea class="response" id="r4" data-note="r4"></textarea>
+</article>
+<article class="station-card" data-station="5">
+<p class="station-number">Station 5 · Check the evidence</p>
+<h2>“The source supports my claim, right?”</h2>
+<p class="scenario"><strong>Learner says:</strong> “I found a real article, so I’m ready to cite the AI summary.”</p>
+<p><strong>Ask:</strong></p><ul><li>Where in the article does the claim appear?</li><li>Does the source support the exact wording, scope, and strength of the claim?</li><li>What limits or qualifications should travel with it?</li></ul>
+<p><strong>Try:</strong> Separate “the source exists” from “the source supports this statement.”</p>
+<label class="response-label" for="r5">A question or response that would help:</label><textarea class="response" id="r5" data-note="r5"></textarea>
+</article>
+<article class="station-card" data-station="6">
+<p class="station-number">Station 6 · Notice perspective and missing context</p>
+<h2>“I only found one side.”</h2>
+<p class="scenario"><strong>Learner says:</strong> “Everything I found seems to agree with the AI answer.”</p>
+<p><strong>Ask:</strong></p><ul><li>Whose experience or expertise is represented?</li><li>What definitions, populations, dates, or conditions might change the answer?</li><li>What disagreement or alternative explanation should you look for?</li></ul>
+<p><strong>Try:</strong> Look for relevant limits and disagreement without assuming that every issue has two equally supported sides.</p>
+<label class="response-label" for="r6">A question or response that would help:</label><textarea class="response" id="r6" data-note="r6"></textarea>
+</article>
+<article class="station-card" data-station="7">
+<p class="station-number">Station 7 · Agree on a next step</p>
+<h2>“What should I do now?”</h2>
+<p class="scenario"><strong>Learner says:</strong> “I have some sources and checked a few claims. How do I know when I’m done?”</p>
+<p><strong>Ask:</strong></p><ul><li>What do you know now, and what remains unresolved?</li><li>What is one defensible next step: verify, revise, cite, ask for help, or stop?</li><li>How will you explain what AI contributed and what you decided?</li></ul>
+<p><strong>Try:</strong> Help the learner choose a next action they can explain. “I don’t know yet, and here is what I checked” can be a responsible conclusion.</p>
+<label class="response-label" for="r7">A question or response that would help:</label><textarea class="response" id="r7" data-note="r7"></textarea>
+</article>
+</div>
+<div class="activity-panel">
+<h2>Debrief</h2>
+<div class="review-list">
+<label><input type="checkbox"><span>We clarified the learner’s goal before suggesting a tool.</span></label>
+<label><input type="checkbox"><span>We distinguished a real source from a source that supports a claim.</span></label>
+<label><input type="checkbox"><span>We asked open questions and treated uncertainty respectfully.</span></label>
+<label><input type="checkbox"><span>We agreed on a next step the learner could explain.</span></label>
+</div>
+<p><strong>Discuss:</strong> Which question changed the direction of the conversation? Where could a librarian accidentally take over the learner’s decision? What would you adapt for a different discipline or assignment?</p>
+</div>
+<div class="activity-panel screen-only">
+<h2>Facilitator notes</h2>
+<p>Suggested timing: 3 minutes to introduce roles, 18–21 minutes for seven stations, and 5–10 minutes for debrief. For online synchronous use, assign one breakout room per station or share one card at a time. For asynchronous use, have learners choose three stations and write a brief response to each.</p>
+<p>This activity is a practice framework. Adapt questions to the learner’s context, assignment, accessibility needs, and local AI policy.</p>
+</div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-grid"><div><strong>Critical AI Literacy</strong><p>Research, teaching, and practice for higher education.</p></div><div><a href="resources.html">Resources</a><p>© <span id="year"></span> Critical AI Literacy</p></div></div></footer>
+<script>
+(()=>{const boxes=[...document.querySelectorAll(".response")],progress=document.getElementById("progress");function update(){const count=boxes.filter(x=>x.value.trim()).length;progress.textContent="Stations visited: "+count+" of 7"}boxes.forEach(x=>x.addEventListener("input",update));document.getElementById("clear-notes").addEventListener("click",()=>{boxes.forEach(x=>x.value="");update();boxes[0].focus()});document.getElementById("year").textContent=new Date().getFullYear()})();
+</script>
+</body>
+</html>
