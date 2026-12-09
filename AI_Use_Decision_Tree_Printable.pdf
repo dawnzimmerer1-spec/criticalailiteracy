@@ -1,0 +1,115 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2328 >>
+stream
+0.086 0.149 0.227 rg 48 766 516 5 re f
+BT /F2 21 Tf 48 738 Td (AI Use Decision Tree) Tj ET
+BT /F1 10.5 Tf 48 712 Td (Offline guide | Decide whether generative AI belongs in a task, what role it should) Tj ET
+BT /F1 10.5 Tf 48 698 Td (play, and what responsibilities remain yours.) Tj ET
+0.247 0.459 0.435 rg 48 670 4 16 re f
+BT /F2 11.5 Tf 60 674 Td (Question 1 | Is AI use permitted for this task?) Tj ET
+BT /F1 10 Tf 60 655 Td (Check the assignment, syllabus, instructor guidance, institutional policy, professional) Tj ET
+BT /F1 10 Tf 60 642.5 Td (rules, or research protocol before opening a tool. If AI is prohibited, do not use it) Tj ET
+BT /F1 10 Tf 60 630 Td (for this task. If permitted or not restricted, continue.) Tj ET
+0.247 0.459 0.435 rg 48 607.5 4 16 re f
+BT /F2 11.5 Tf 60 611.5 Td (Question 2 | Would AI support the learning goal, or bypass it?) Tj ET
+BT /F1 10 Tf 60 592.5 Td (Identify what you are supposed to learn or demonstrate. If AI performs the thinking the) Tj ET
+BT /F1 10 Tf 60 580 Td (task is designed to assess, it may undermine the assignment. If it bypasses the goal,) Tj ET
+BT /F1 10 Tf 60 567.5 Td (limit or avoid AI. If it supports the goal, continue.) Tj ET
+0.247 0.459 0.435 rg 48 545 4 16 re f
+BT /F2 11.5 Tf 60 549 Td (Question 3 | Does the task involve protected information?) Tj ET
+BT /F1 10 Tf 60 530 Td (Consider student or health data, unpublished research, workplace or client records,) Tj ET
+BT /F1 10 Tf 60 517.5 Td (copyrighted material, or anything you do not have permission to upload. If yes, use an) Tj ET
+BT /F1 10 Tf 60 505 Td (approved system or remove the sensitive material. If neither is possible, do not use AI.) Tj ET
+BT /F1 10 Tf 60 492.5 Td (Otherwise, continue.) Tj ET
+0.247 0.459 0.435 rg 48 470 4 16 re f
+BT /F2 11.5 Tf 60 474 Td (Question 4 | Can you independently evaluate the output?) Tj ET
+BT /F1 10 Tf 60 455 Td (AI can sound convincing while being wrong. Consider whether you have the subject) Tj ET
+BT /F1 10 Tf 60 442.5 Td (knowledge, source access, and time needed to check it. If no, use AI only for low-stakes) Tj ET
+BT /F1 10 Tf 60 430 Td (brainstorming or choose another approach. If yes, continue.) Tj ET
+0.4 0.45 0.5 rg 48 34 516 0.7 re f
+BT /F1 8 Tf 48 20 Td (Critical AI Literacy | AI Use Decision Tree) Tj ET
+BT /F1 8 Tf 531 20 Td (1 / 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3391 >>
+stream
+0.086 0.149 0.227 rg 48 766 516 5 re f
+BT /F2 21 Tf 48 738 Td (Make and document your choice) Tj ET
+BT /F1 10.5 Tf 48 712 Td (Work through the questions on page 1, then use these prompts to carry the decision into) Tj ET
+BT /F1 10.5 Tf 48 698 Td (your assignment.) Tj ET
+0.247 0.459 0.435 rg 48 670 4 16 re f
+BT /F2 11.5 Tf 60 674 Td (Question 5 | What role should AI play?) Tj ET
+BT /F1 10 Tf 60 655 Td (Choose a bounded role: brainstorming possibilities, questions, keywords, or) Tj ET
+BT /F1 10 Tf 60 642.5 Td (alternatives; offering a starting explanation you will verify; clarifying or) Tj ET
+BT /F1 10 Tf 60 630 Td (reorganizing work you created; or suggesting research directions and search terms. AI) Tj ET
+BT /F1 10 Tf 60 617.5 Td (should not replace source verification or produce the answer you are expected to create.) Tj ET
+BT /F1 10 Tf 60 605 Td (If its role grows into producing the answer, return to Question 2.) Tj ET
+0.247 0.459 0.435 rg 48 582.5 4 16 re f
+BT /F2 11.5 Tf 60 586.5 Td (Question 6 | Can you explain and disclose what AI contributed?) Tj ET
+BT /F1 10 Tf 60 567.5 Td (Be ready to describe what the tool did, what you changed, what you verified, and which) Tj ET
+BT /F1 10 Tf 60 555 Td (decisions remained yours. If yes, continue, verify the output, and disclose the use as) Tj ET
+BT /F1 10 Tf 60 542.5 Td (required. If no, reduce AI's role until you can account for the work.) Tj ET
+0.247 0.459 0.435 rg 48 520 4 16 re f
+BT /F2 11.5 Tf 60 524 Td (Outcome | Use AI with verification) Tj ET
+BT /F1 10 Tf 60 505 Td (The task permits AI, supports the learning goal, uses information appropriate to share,) Tj ET
+BT /F1 10 Tf 60 492.5 Td (and leaves you able to evaluate and explain the output.) Tj ET
+0.247 0.459 0.435 rg 48 470 4 16 re f
+BT /F2 11.5 Tf 60 474 Td (Outcome | Use AI with limits) Tj ET
+BT /F1 10 Tf 60 455 Td (AI may help with brainstorming, explanation, or revision, but should not do the central) Tj ET
+BT /F1 10 Tf 60 442.5 Td (thinking, evidence work, or final judgment.) Tj ET
+0.247 0.459 0.435 rg 48 420 4 16 re f
+BT /F2 11.5 Tf 60 424 Td (Outcome | Choose another approach) Tj ET
+BT /F1 10 Tf 60 405 Td (Do not use AI when it is prohibited, exposes protected information, replaces the) Tj ET
+BT /F1 10 Tf 60 392.5 Td (learning goal, or produces work you cannot independently evaluate.) Tj ET
+0.247 0.459 0.435 rg 48 370 4 16 re f
+BT /F2 11.5 Tf 60 374 Td (Offline planning notes) Tj ET
+BT /F1 10 Tf 60 355 Td (Task and learning goal: __________________________________________________) Tj ET
+BT /F1 10 Tf 60 342.5 Td (Course or workplace AI rule: ____________________________________________) Tj ET
+BT /F1 10 Tf 60 330 Td (Information I will not upload: __________________________________________) Tj ET
+BT /F1 10 Tf 60 317.5 Td (AI role and what I will verify: _________________________________________) Tj ET
+BT /F1 10 Tf 60 305 Td (How I will explain or disclose AI's contribution: _________________________) Tj ET
+0.247 0.459 0.435 rg 48 282.5 4 16 re f
+BT /F2 11.5 Tf 60 286.5 Td (Core principle) Tj ET
+BT /F1 10 Tf 60 267.5 Td (Permission is only the first question. Appropriate use also depends on purpose, privacy,) Tj ET
+BT /F1 10 Tf 60 255 Td (evidence, agency, and accountability.) Tj ET
+0.4 0.45 0.5 rg 48 34 516 0.7 re f
+BT /F1 8 Tf 48 20 Td (Critical AI Literacy | AI Use Decision Tree) Tj ET
+BT /F1 8 Tf 531 20 Td (2 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000002637 00000 n 
+0000002773 00000 n 
+0000006216 00000 n 
+0000006286 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6361
+%%EOF
